@@ -4,11 +4,15 @@
 
 I'm an AI engineer and creator based in Hong Kong. I build Agent workflows and the harness around them: reviewable plans, explicit approval, evidence, validation, and usable artifacts.
 
-My public projects focus on spoken media and document workflows, where planning, evidence and validation turn Agent output into something people can review and use.
+My public projects focus on personal finance quant, spoken media, and document workflows, where planning, evidence and validation turn Agent output into something people can review and use.
 
 [LinkedIn](https://www.linkedin.com/in/huzujun/) · [X](https://x.com/poet_coder) · [Xiaohongshu · 诗人程序员 Jun.AI](https://www.xiaohongshu.com/user/profile/5b40fe744eacab72c9f480ef) · [PoetCut](https://poetcut.online/)
 
 ## Open agent skills
+
+### [Life Quant](https://github.com/PoetCoderJun/life-quant)
+
+Everyone uses AI to write research reports and run quant models on the market — almost no one does it for their own life. Drop in bills, receipts, or asset screenshots; your agent builds a local ledger and delivers an institutional-grade personal wealth quant PDF ([interactive slides](https://life-quant-slides.vercel.app)).
 
 ### [DraftCut](https://github.com/PoetCoderJun/DraftCut)
 

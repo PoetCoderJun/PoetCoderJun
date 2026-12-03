@@ -4,11 +4,15 @@
 
 我是在香港工作的 AI 工程师与创作者。我构建 Agent 工作流，以及让它可交付的 Harness：可审查的计划、明确审批、证据、验证与可继续使用的成品。
 
-我的公开作品主要围绕口述媒体与文档工作流：通过规划、证据与验证，把 Agent 的输出变成可以审阅、可以使用的成品。
+我的公开作品主要围绕个人财务量化、口述媒体与文档工作流：通过规划、证据与验证，把 Agent 的输出变成可以审阅、可以使用的成品。
 
 [LinkedIn](https://www.linkedin.com/in/huzujun/) · [X](https://x.com/poet_coder) · [小红书 · 诗人程序员 Jun.AI](https://www.xiaohongshu.com/user/profile/5b40fe744eacab72c9f480ef) · [PoetCut](https://poetcut.online/)
 
 ## 开源的 Agent Skill
+
+### [Life Quant（人生投研）](https://github.com/PoetCoderJun/life-quant)
+
+全世界都在用 AI 给市场写研报、跑量化，却很少有人系统地给自己的人生财务做过一次投研。把账单、消费邮件或资产截图发给你的 Agent，自动沉淀本地账本并交付机构级个人财富量化研报 PDF（[交互式讲解 Slides](https://life-quant-slides.vercel.app)）。
 
 ### [DraftCut](https://github.com/PoetCoderJun/DraftCut)
 
